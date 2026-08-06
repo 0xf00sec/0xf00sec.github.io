@@ -1,0 +1,5 @@
+{% unless page.url == '/' or page.layout == 'post' %}
+<footer>
+  <a href="{{ '/' | relative_url }}">index</a>{% unless page.url == '/404.html' %}<span> / </span><a href="https://github.com/0xf00sec">source</a>{% if page.mirror %}<span> / </span><a href="{{ page.mirror | escape }}">mirror</a>{% endif %}{% endunless %}
+</footer>
+{% endunless %}

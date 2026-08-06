@@ -1,0 +1,20 @@
+---
+layout: default
+---
+
+<h1 id="archive">Articles</h1>
+  {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {% for year in posts_by_year %}
+  <h3>{{ year.name }}</h3>
+  <ul>
+    {% for post in year.items %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      {% if post.challenge_type %}<span>[{{ post.challenge_type | escape }}]</span>{% endif %}
+      <time datetime="{{ post.date | date_to_xmlschema }}">({{ post.date | date: "%b %-d" }})</time>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+
+{{ content }}

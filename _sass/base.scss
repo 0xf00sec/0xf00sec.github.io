@@ -1,0 +1,51 @@
+body {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 0 12px;
+    background: white;
+    color: black;
+    font: 16px/1.35 "Times New Roman", serif;
+    overflow-wrap: break-word;
+}
+
+h1 { font-size: 24px; }
+h2 { font-size: 20px; }
+h3 { font-size: 16px; }
+article { line-height: 1.5; }
+article h2, article h3, article h4 { margin-top: 1.75em; margin-bottom: .5em; }
+blockquote { margin: 1em 0; padding-left: 1em; border-left: 2px solid #aaa; }
+nav, footer { margin: 1em 0; }
+pre, code { font-family: monospace; font-size: 13px; }
+pre { overflow-x: auto; padding: 8px; background: #f5f5f5; line-height: 1.5; }
+pre code { font-size: inherit; }
+img { max-width: 100%; height: auto; }
+table { display: block; overflow: auto; border-collapse: collapse; }
+th, td { padding: 4px 8px; border-bottom: 1px solid #ccc; text-align: left; }
+.post-meta { color: #555; }
+
+.highlight .c, .highlight .cm, .highlight .c1, .highlight .cs { color: #006000; font-style: normal; }
+.highlight .err { color: #900; font-weight: bold; }
+.highlight .k, .highlight .kc, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr { color: #000099; font-weight: bold; }
+.highlight .cp { color: #333; }
+.highlight .s, .highlight .sb, .highlight .sc, .highlight .sd, .highlight .s2, .highlight .se,
+.highlight .sh, .highlight .si, .highlight .sx, .highlight .sr, .highlight .s1 { color: #8b0000; }
+.highlight .na { color: #600; }
+.highlight .nt { color: #600; }
+.highlight .nb, .highlight .bp, .highlight .nc, .highlight .nn { color: #005f73; }
+.highlight .nf, .highlight .nd { color: #663c00; }
+.highlight .m, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .mo { color: #006030; }
+.highlight .no, .highlight .nv, .highlight .vc, .highlight .vg, .highlight .vi { color: #000066; }
+.highlight .ni { color: #600; }
+.highlight .ow, .highlight .ss { color: #000099; font-weight: bold; }
+.highlight .ge { font-style: italic; }
+.highlight .gs { font-weight: bold; }
+.highlight .gi { color: #22863a; background: #eef8f0; }
+.highlight .gd { color: #b31d28; background: #ffeef0; }
+.highlight .p { color: #222; }
+
+@media print {
+    body { max-width: none; }
+    nav, footer { display: none; }
+    .highlight * { color: black !important; background: transparent !important; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+}

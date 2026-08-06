@@ -1,0 +1,19 @@
+---
+layout: default
+---
+
+<header>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="post-meta">
+    {% if page.authors and page.authors.size > 0 %}by {{ page.authors | join: ", " | escape }}, {% endif %}
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+  </p>
+</header>
+
+<article>{{ content }}</article>
+
+<nav aria-label="Post navigation">
+  {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">previous</a>{% endif %}
+  {% if page.previous and page.next %} | {% endif %}
+  {% if page.next %}<a href="{{ page.next.url | relative_url }}">next</a>{% endif %}
+</nav>
